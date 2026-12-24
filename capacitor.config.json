@@ -1,1 +1,10 @@
-{"appId":"com.sagar.movies","appName":"Sagar Movies","webDir":"www","bundledWebRuntime":false}
+{
+  "appId": "com.sagar.movies",
+  "appName": "Sagar Movies",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "url": "https://heartmovies.cv/c/web-series/",
+    "cleartext": false
+  }
+}
