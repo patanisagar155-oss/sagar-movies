@@ -1,5 +1,7 @@
 name: Build Sagar Movies APK
 on:
+  push:
+    branches: [ "main" ]
   workflow_dispatch:
 jobs:
   build:
